@@ -1,0 +1,17 @@
+{
+  "name": "nikki-desktop-pet",
+  "productName": "暖暖",
+  "version": "0.2.1",
+  "private": true,
+  "description": "暖暖桌宠 · 满分出发和星之海",
+  "main": "src/main/index.cjs",
+  "scripts": {
+    "start": "electron .",
+    "check": "node scripts/check/wardrobe.cjs",
+    "build": "node scripts/build/package.cjs"
+  },
+  "devDependencies": {
+    "@electron/asar": "3.4.1",
+    "electron": "45.0.0"
+  }
+}

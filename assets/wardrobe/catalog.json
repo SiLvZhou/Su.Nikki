@@ -1,0 +1,22 @@
+[
+  {
+    "id": "perfect-start",
+    "name": "满分出发",
+    "image": "perfect-start/nikki.png",
+    "width": 1440,
+    "height": 1440,
+    "windowWidth": 720,
+    "sha256": "089d4bc9465f0af5f44bf0e44d6d54ff3e5716781c77c40bb7f0dc03fde29e30",
+    "source": "https://wiki.biligame.com/wxnn/套装满分出发"
+  },
+  {
+    "id": "sea-of-stars",
+    "name": "星之海",
+    "image": "sea-of-stars/nikki.png",
+    "width": 1440,
+    "height": 1440,
+    "windowWidth": 1080,
+    "sha256": "87244bccffae25dcf9a01b28ec25d76c1060c87f959930381e158f68bcd8e747",
+    "source": "https://wiki.biligame.com/wxnn/套装星之海"
+  }
+]
