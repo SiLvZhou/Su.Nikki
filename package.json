@@ -1,9 +1,9 @@
 {
-  "name": "nikki-desktop-pet",
-  "productName": "暖暖",
+  "name": "su.nikki",
+  "productName": "苏.Nikki  无限暖暖桌宠",
   "version": "0.2.1",
   "private": true,
-  "description": "暖暖桌宠 · 满分出发和星之海",
+  "description": "《无限暖暖》Windows 桌宠，支持「满分出发」和「星之海」两套服装切换。",
   "main": "src/main/index.cjs",
   "scripts": {
     "start": "electron .",
